@@ -32,38 +32,40 @@ January 2024 - July 2025 <br>
 
 **Data Science Intern** _HP Inc., AI Systems — Houston, TX_<br>
 May - December 2023 <br>
-- Built time-series models for anomaly and change-point detection using scikit-learn and PySpark.
-- Analyzed large-scale product telemetry data on Spark clusters.
+- Developed temporal machine learning models for change-point and anomaly detection on product data using scikit-learn.
+- Analyzed big data on PySpark clusters to derive insights and support decision-making.
+- Led exploration of new data to identify appropriate modeling techniques and extract meaningful patterns.
 - Fine-tuned open-source LLMs with AWS JumpStart and explored new LLM use cases.
 
 **Software Development Intern (XR Team)** _State Farm Insurance — Remote_<br>
 May - August 2020 <br>
-- Developed a Virtual Reality onboarding experience using C# and Unity.
-- Designed interactive in-VR interfaces following human-computer interaction principles.
+- Applied human-computer interaction guidelines and concepts to create engaging internal applications.
+- Implemented a Virtual Reality simulation for employee onboarding using C# and the Unity IDE.
+- Designed and built a mobile application within the VR simulation with seamless user interactions.
 
 ## Research Experience
 
 **Research Assistant** _DILAC at Georgia Institute of Technology, Atlanta, GA_ <br>
 NLP Analysis on the Works of Ralph Waldo Emerson <br>
 February 2021 - August 2021 <br>
-- Performed entity extraction on the collected works of Ralph Waldo Emerson with spaCy and NeuralCoref, validating entities with SPARQL queries against Wikidata.
-- Built a knowledge graph of frequently mentioned entities for analysis.
-- Visualized entity relationships with D3.
+- Performed entity extraction on the collected works of Ralph Waldo Emerson with spaCy and NeuralCoref.
+- Used SPARQL queries on Wikidata to validate entities.
+- Built a knowledge graph of Emerson's frequently mentioned entities for analysis, visualized with D3.
 
 **Research Assistant** _Linguistics Department at Georgia Institute of Technology, Atlanta, GA_ <br>
 [Language & Politics in the New South](https://dilac.iac.gatech.edu/node/69) <br>
 August 2020 - December 2021 <br>
-- Collected sociolinguistic interviews from native Georgia residents, transcribed speech in PRAAT, and measured vowel space using DARLA.
-- Ran statistical analyses in R and Python on speech and survey data.
-- Designed and deployed surveys on Amazon Mechanical Turk.
-- Awarded the President's Undergraduate Research Award.
+- Collected sociolinguistic interviews from native Georgia residents, transcribed speech using PRAAT, and measured vowel space using DARLA.
+- Created Python and R programs to analyze the relationship between participants' political ideology and "Southern vowels".
+- Received the President's Undergraduate Research Award for this work.
 
 ## Teaching Experience
 
 **Graduate Teaching Assistant** _College of Computing at Georgia Institute of Technology, Atlanta, GA_ <br>
 CS 4510, Automata and Complexity <br>
 August 2022 - May 2023 <br>
-- Held office hours, graded homework and exams, and converted recorded lectures into printed notes for students.
+- Conducted office hours and helped students learn automata theory.
+- Graded homework and exams, and converted recorded lectures into printed notes for students.
 
 **Teaching Assistant** _College of Computing at Georgia Institute of Technology, Atlanta, GA_ <br>
 CS 1331, Introduction to Object-Oriented Programming <br>
