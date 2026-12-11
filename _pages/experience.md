@@ -8,32 +8,37 @@ permalink: /experience/
 
 **Senior AI Applied Scientist** _Circle, AI Labs — Remote_<br>
 December 2026 - Present <br>
-- Designed and deployed a model router for Circle's cloud agent that matched each prompt to the best-fit LLM, using a task classifier built on a dataset of engineering work and a tuned model capability matrix.
-- Led A/B tests of the router against the agent's default model settings with live users, using their feedback to compare model performance and routing quality.
+- Designed and deployed LLM routing systems that matched tasks to the best-fit model.
+- Built and trained classification models on curated datasets of engineering work.
+- Ran A/B tests and online experiments with live users to compare model performance.
+- Analyzed user feedback and model behavior to guide model selection.
 
 **AI Applied Scientist II** _Circle, AI Labs — Remote_<br>
 August 2025 - November 2026 <br>
-- Created and owned Circle Bench, an LLM evaluation benchmark tracking how Circle products surface in Anthropic, OpenAI, Gemini and open-source AI agents after every product and model release, run on E2B sandboxes with the Harbor benchmark suite; findings drove marketing strategy that increased revenue.
-- Built and launched the Circle CLI, a public developer tool that lets AI agents execute on-chain actions (USDC transfers, swaps, bridging, smart contract calls) through permissioned agent wallets; reached 12.7k+ downloads and drove 40k completed contract actions on Arc in one week.
-- Led productionization of Arc Studio, Circle's public AI coding agent for building on-chain apps, which reached 5.3k active developers and 10k apps in its first month.
-- Engineered long-session memory, auto-compaction and session-length tracking for Arc Studio, and launched Plan and Build modes with prompts tuned and evaluated in LangSmith.
+- Built LLM evaluation benchmarks across Anthropic, OpenAI, Gemini, and open-source models using E2B sandboxes and Harbor.
+- Developed public developer tools and CLIs that let AI agents take on-chain actions.
+- Led productionization of a public AI coding agent, working across TypeScript, Remix, PostgreSQL, DynamoDB, S3, and LocalStack.
+- Engineered agent memory, context management, and planning features for long-running sessions.
+- Wrote, tuned, and evaluated prompts with LangSmith tracing and evaluation tools.
+- Turned evaluation results into insights for product and marketing teams.
 
 **Data Scientist** _HP Inc., AI Systems — Remote_<br>
 January 2024 - July 2025 <br>
-- Cut chatbot latency by 14s and API costs by up to 70% by rebuilding an interactive data-exploration chatbot on Pydantic AI's agentic framework and adding response caching.
-- Trained and deployed a neural network classifying positive vs. negative user experience, improving accuracy by 12% by modeling the relationship between unstructured survey text and telemetry data.
-- Created an LLM benchmarking suite with proprietary data to evaluate 7+ open-source and fine-tuned models on domain-specific tasks, including structured database querying and QA.
-- Engineered a Retrieval-Augmented Generation (RAG) chatbot using open-source LLMs and MongoDB Atlas Vector Search to answer questions from 10k enterprise knowledge base articles.
+- Built agentic chatbots for data exploration with Pydantic AI, focusing on latency and cost.
+- Trained and deployed neural network classifiers combining unstructured text and telemetry data.
+- Created LLM benchmarking suites to evaluate open-source and fine-tuned models on domain-specific tasks.
+- Engineered Retrieval-Augmented Generation (RAG) systems with open-source LLMs and MongoDB Atlas Vector Search.
 
 **Data Science Intern** _HP Inc., AI Systems — Houston, TX_<br>
 May - December 2023 <br>
-- Built temporal machine learning models using scikit-learn and PySpark to detect anomalies and change-points in large-scale product telemetry data.
-- Fine-tuned open-source LLMs with AWS JumpStart to automate internal resources and explore new LLM use cases.
+- Built time-series models for anomaly and change-point detection using scikit-learn and PySpark.
+- Analyzed large-scale product telemetry data on Spark clusters.
+- Fine-tuned open-source LLMs with AWS JumpStart and explored new LLM use cases.
 
 **Software Development Intern (XR Team)** _State Farm Insurance — Remote_<br>
 May - August 2020 <br>
-- Implemented a Virtual Reality simulation for employee onboarding using C# and the Unity IDE.
-- Designed and built a mobile application within the VR simulation with seamless user interactions.
+- Developed a Virtual Reality onboarding experience using C# and Unity.
+- Designed interactive in-VR interfaces following human-computer interaction principles.
 
 ## Research Experience
 
@@ -41,13 +46,16 @@ May - August 2020 <br>
 NLP Analysis on the Works of Ralph Waldo Emerson <br>
 February 2021 - August 2021 <br>
 - Performed entity extraction on the collected works of Ralph Waldo Emerson with spaCy and NeuralCoref, validating entities with SPARQL queries against Wikidata.
-- Built a knowledge graph of Emerson's most frequently mentioned entities for analysis, visualized with D3.
+- Built a knowledge graph of frequently mentioned entities for analysis.
+- Visualized entity relationships with D3.
 
 **Research Assistant** _Linguistics Department at Georgia Institute of Technology, Atlanta, GA_ <br>
 [Language & Politics in the New South](https://dilac.iac.gatech.edu/node/69) <br>
 August 2020 - December 2021 <br>
 - Collected sociolinguistic interviews from native Georgia residents, transcribed speech in PRAAT, and measured vowel space using DARLA.
-- Ran statistical analyses in R and Python linking Southern vowel features to political ideology and perceptions of it; awarded the President's Undergraduate Research Award.
+- Ran statistical analyses in R and Python on speech and survey data.
+- Designed and deployed surveys on Amazon Mechanical Turk.
+- Awarded the President's Undergraduate Research Award.
 
 ## Teaching Experience
 
