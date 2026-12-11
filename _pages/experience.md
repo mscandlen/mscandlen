@@ -17,8 +17,7 @@ December 2026 - Present <br>
 August 2025 - November 2026 <br>
 - Built a benchmark tracking how Anthropic, OpenAI, Gemini, and open-source agents surface Circle products, rerun after every product and model release.
 - Built a CLI that gives AI agents permissioned wallets to send USDC, swap, bridge, and call smart contracts.
-- Led productionization of a public AI coding agent for building on-chain apps.
-- Fixed quality degradation in long agent sessions with session-length tracking, auto-compaction, and per-project memory.
+- Fixed quality degradation in long sessions of a public AI coding agent for building on-chain apps, using session-length tracking, auto-compaction, and per-project memory.
 - Designed separate Plan and Build modes for the agent, each with its own tuned and evaluated prompts.
 - _Tools: TypeScript, Remix, LangSmith, E2B, Harbor, Open Wallet Standard, Circle SDKs, PostgreSQL, DynamoDB, AWS S3, LocalStack_
 
@@ -33,8 +32,7 @@ January 2024 - July 2025 <br>
 **Data Science Intern** _HP Inc., AI Systems — Houston, TX_<br>
 May - December 2023 <br>
 - Built time-series models detecting anomalies and change-points in large-scale product telemetry for real-time monitoring.
-- Fine-tuned open-source LLMs to automate internal resources.
-- _Tools: Python, Pandas, Jupyter, scikit-learn, PySpark, AWS SageMaker JumpStart_
+- _Tools: Python, Pandas, Jupyter, scikit-learn, PySpark_
 
 **Software Development Intern (XR Team)** _State Farm Insurance — Remote_<br>
 May - August 2020 <br>
