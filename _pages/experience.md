@@ -10,7 +10,7 @@ permalink: /experience/
 December 2026 - Present <br>
 - Designed and deployed LLM routing systems on the Pi agent harness, matching tasks to the best-fit model across open-source, Claude, GPT, and Gemini models.
 - Built and trained classification models on curated datasets of engineering work using the OpenAI Decisions API and Jev.
-- Ran A/B tests and online experiments with live users, analyzing results in BigQuery to compare model performance.
+- Ran A/B tests and online experiments with live users, analyzing results from BigQuery on Google Cloud Platform (GCP) to compare model performance.
 - Analyzed user feedback and model behavior to guide model selection.
 
 **AI Applied Scientist II** _Circle, AI Labs — Remote_<br>
