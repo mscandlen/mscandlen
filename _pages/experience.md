@@ -6,7 +6,7 @@ permalink: /experience/
 
 ## Work Experience
 
-### Circle, AI Labs — Arlington, VA
+### Circle, AI Labs — Remote
 
 **Senior AI Applied Scientist** <br>
 December 2026 - Present <br>
@@ -22,7 +22,7 @@ August 2025 - November 2026 <br>
 
 ### HP Inc., AI Systems
 
-**Data Scientist** _San Diego, CA_ <br>
+**Data Scientist** _Remote_ <br>
 January 2024 - July 2025 <br>
 - Cut chatbot latency by 14s and API costs by up to 70% by rebuilding an interactive data-exploration chatbot on Pydantic AI's agentic framework and adding response caching.
 - Trained and deployed a neural network classifying positive vs. negative user experience, improving accuracy by 12% by modeling the relationship between unstructured survey text and telemetry data.
