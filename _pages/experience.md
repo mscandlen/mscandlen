@@ -28,6 +28,7 @@ January 2024 - July 2025 <br>
 - Trained and deployed neural network classifiers combining unstructured text and telemetry data.
 - Created LLM benchmarking suites to evaluate open-source and fine-tuned models on domain-specific tasks.
 - Engineered Retrieval-Augmented Generation (RAG) systems with open-source LLMs and MongoDB Atlas Vector Search.
+- Built and orchestrated ML pipelines with AWS SageMaker and Airflow DAGs.
 
 **Data Science Intern** _HP Inc., AI Systems — Houston, TX_<br>
 May - December 2023 <br>
