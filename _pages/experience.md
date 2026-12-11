@@ -34,7 +34,7 @@ May - December 2023 <br>
 - Built temporal machine learning models using scikit-learn and PySpark to detect anomalies and change-points in large-scale product telemetry data.
 - Fine-tuned open-source LLMs with AWS JumpStart to automate internal resources and explore new LLM use cases.
 
-### State Farm Insurance — Phoenix, AZ
+### State Farm Insurance — Remote
 
 **Software Development Intern (XR Team)** <br>
 May - August 2020 <br>
