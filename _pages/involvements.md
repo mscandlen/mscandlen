@@ -26,8 +26,8 @@ Liotta, M. & Madelyn Scandlen. 2021. **Language and Politics in the New South**.
 **Computer** <br>
 _Languages & Frameworks_: Python, Java, TypeScript, SQL, JavaScript, C#, R, Spark, Remix <br>
 _ML & NLP_: PyTorch, Keras, TensorFlow, Scikit-learn, Hugging Face Transformers, LangChain, Pydantic AI, spaCy, NLTK, NumPy, Pandas <br>
-_LLM & Agent Tooling_: Anthropic, OpenAI & Gemini APIs, LangSmith, E2B, Harbor, MongoDB Atlas Vector Search, Pinecone, ChromaDB, Streamlit <br>
-_Cloud & Data_: AWS (SageMaker, Bedrock, S3, DynamoDB, Redshift), Airflow, PostgreSQL, LocalStack, Git, Tableau, D3 <br>
+_LLM & Agent Tooling_: Anthropic, OpenAI & Gemini APIs, Pi agent harness, LangSmith, E2B, Harbor, MongoDB Atlas Vector Search, Pinecone, ChromaDB, Streamlit <br>
+_Cloud & Data_: AWS (SageMaker, Bedrock, S3, DynamoDB, Redshift), Airflow, BigQuery, PostgreSQL, LocalStack, Git, Tableau, D3 <br>
 _Topics_: LLM Agents, Model Evaluation, Natural Language Processing, Machine Learning, Statistical Modeling <br>
 
 **Language** <br>
