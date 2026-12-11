@@ -8,30 +8,38 @@ permalink: /experience/
 
 **Senior AI Applied Scientist** _Circle, AI Labs — Remote_<br>
 December 2026 - Present <br>
-- Built an LLM router that sends each prompt to the model best suited to the task, across Claude, GPT, Gemini, and open-source models.
-- Trained the router's task classifier on a dataset of categorized engineering tasks, and built a capability matrix scoring each model by task category.
-- A/B tested the router against default model settings with live users to measure whether routing improved results.
+- Built an LLM router that sent each prompt to the best-fit model.
+- Routed across Claude, GPT, Gemini, and open-source models.
+- Trained the router's task classifier on a dataset of categorized engineering tasks.
+- Built a capability matrix scoring each model by task category.
+- A/B tested the router against default model settings with live users.
 - _Tools: Pi agent harness, OpenAI Decisions API, Jev, BigQuery (GCP)_
 
 **AI Applied Scientist II** _Circle, AI Labs — Remote_<br>
 August 2025 - November 2026 <br>
-- Built a benchmark tracking how Anthropic, OpenAI, Gemini, and open-source agents surface Circle products, rerun after every product and model release.
-- Built a CLI that gives AI agents permissioned wallets to send USDC, swap, bridge, and call smart contracts.
-- Fixed quality degradation in long sessions of a public AI coding agent for building on-chain apps, using session-length tracking, auto-compaction, and per-project memory.
-- Designed separate Plan and Build modes for the agent, each with its own tuned and evaluated prompts.
+- Built a benchmark tracking how Anthropic, OpenAI, Gemini, and open-source agents surface Circle products.
+- Reran the benchmark after every product and model release.
+- Built a CLI giving AI agents permissioned wallets for on-chain actions.
+- Let agents send USDC, swap, bridge, and call smart contracts within user-set spending limits.
+- Fixed quality degradation in long sessions of a public AI coding agent.
+- Added session-length tracking, auto-compaction, and per-project memory to the agent.
+- Built separate Plan and Build modes, each with its own tuned and evaluated prompts.
 - _Tools: TypeScript, Remix, LangSmith, E2B, Harbor, Open Wallet Standard, Circle SDKs, PostgreSQL, DynamoDB, AWS S3, LocalStack_
 
 **Data Scientist** _HP Inc., AI Systems — Remote_<br>
 January 2024 - July 2025 <br>
-- Cut the latency and API cost of a data-exploration chatbot by rebuilding it as an agent and adding response caching.
-- Trained and deployed a neural network that predicts positive vs. negative user experience by combining survey text with telemetry.
-- Built an LLM benchmark on proprietary data comparing open-source and fine-tuned models on database querying and QA.
+- Rebuilt a data-exploration chatbot as an agent to cut latency.
+- Added response caching to cut API costs.
+- Trained and deployed a neural network classifying user experience as positive or negative.
+- Combined survey text with telemetry data to improve the classifier.
+- Built an LLM benchmark comparing open-source and fine-tuned models on database querying and QA.
 - Built a RAG chatbot that answers questions from an enterprise knowledge base.
 - _Tools: Python, Pydantic AI, Keras, Hugging Face, MongoDB Atlas Vector Search, AWS SageMaker, Airflow_
 
 **Data Science Intern** _HP Inc., AI Systems — Houston, TX_<br>
 May - December 2023 <br>
-- Built time-series models detecting anomalies and change-points in large-scale product telemetry for real-time monitoring.
+- Built time-series models detecting anomalies and change-points in product telemetry.
+- Engineered features from large-scale telemetry on Spark clusters.
 - _Tools: Python, Pandas, Jupyter, scikit-learn, PySpark_
 
 **Software Development Intern (XR Team)** _State Farm Insurance — Remote_<br>
