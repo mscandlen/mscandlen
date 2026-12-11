@@ -6,50 +6,64 @@ permalink: /experience/
 
 ## Work Experience
 
-**Data Scientist (AI Systems Team)** _HP Inc., San Diego, CA_<br>
+### Circle, AI Labs — Arlington, VA
+
+**Senior AI Applied Scientist** <br>
+December 2026 - Present <br>
+- Designed and deployed a model router for Circle's cloud agent that matched each prompt to the best-fit LLM, using a task classifier built on a dataset of engineering work and a tuned model capability matrix.
+- Led A/B tests of the router against the agent's default model settings with live users, using their feedback to compare model performance and routing quality.
+
+**AI Applied Scientist II** <br>
+August 2025 - November 2026 <br>
+- Created and owned Circle Bench, an LLM evaluation benchmark tracking how Circle products surface in Anthropic, OpenAI, Gemini and open-source AI agents after every product and model release, run on E2B sandboxes with the Harbor benchmark suite; findings drove marketing strategy that increased revenue.
+- Built and launched the Circle CLI, a public developer tool that lets AI agents execute on-chain actions (USDC transfers, swaps, bridging, smart contract calls) through permissioned agent wallets; reached 12.7k+ downloads and drove 40k completed contract actions on Arc in one week.
+- Led productionization of Arc Studio, Circle's public AI coding agent for building on-chain apps, which reached 5.3k active developers and 10k apps in its first month.
+- Engineered long-session memory, auto-compaction and session-length tracking for Arc Studio, and launched Plan and Build modes with prompts tuned and evaluated in LangSmith.
+
+### HP Inc., AI Systems
+
+**Data Scientist** _San Diego, CA_ <br>
 January 2024 - July 2025 <br>
-- Fine-tuned and repurposed open-source Large Language Models (LLMs) using AWS JumpStart scaffolding to enhance automation for internal resources.
-- Automated benchmarking for LLMs on proprietary data using state-of-the-art open-source HuggingFace packages to enhance model evaluation and performance metrics.
-- Leveraged LLMs to explore innovative business use cases, identifying avenues for enhanced efficiency and strategic utilization of language models in diverse applications.
+- Cut chatbot latency by 14s and API costs by up to 70% by rebuilding an interactive data-exploration chatbot on Pydantic AI's agentic framework and adding response caching.
+- Trained and deployed a neural network classifying positive vs. negative user experience, improving accuracy by 12% by modeling the relationship between unstructured survey text and telemetry data.
+- Created an LLM benchmarking suite with proprietary data to evaluate 7+ open-source and fine-tuned models on domain-specific tasks, including structured database querying and QA.
+- Engineered a Retrieval-Augmented Generation (RAG) chatbot using open-source LLMs and MongoDB Atlas Vector Search to answer questions from 10k enterprise knowledge base articles.
 
-**Data Science Intern (AI Systems Team)** _HP Inc., Houston, TX_<br>
-May - August 2023 <br>
-- Developed machine learning temporal models for change-point and anomaly detection of company products using scikit-learn packages.
-- Analyzed big data on PySpark clusters to derive actionable insights and support decision-making processes.
-- Spearheaded exploration of new data for appropriate modeling techniques to extract meaningful patterns.
+**Data Science Intern** _Houston, TX_ <br>
+May - December 2023 <br>
+- Built temporal machine learning models using scikit-learn and PySpark to detect anomalies and change-points in large-scale product telemetry data.
+- Fine-tuned open-source LLMs with AWS JumpStart to automate internal resources and explore new LLM use cases.
 
-**Software Development Intern (XR Team)** _State Farm Insurance, Phoenix, AZ_<br>
-May - July 2020 <br>
--	Applied human-computer interaction guidelines and concepts to create engaging internal applications.
--	Implemented a Virtual Reality simulation for employee onboarding, using C# and Unity IDE, resulting in notable improvements in the onboarding process.
--	Designed and constructed a mobile application in the VR simulation with seamless user interactions.
+### State Farm Insurance — Phoenix, AZ
+
+**Software Development Intern (XR Team)** <br>
+May - August 2020 <br>
+- Implemented a Virtual Reality simulation for employee onboarding using C# and the Unity IDE.
+- Designed and built a mobile application within the VR simulation with seamless user interactions.
 
 ## Research Experience
 
 **Research Assistant** _DILAC at Georgia Institute of Technology, Atlanta, GA_ <br>
-[Language & Politics in the New South](https://dilac.iac.gatech.edu/node/69) <br>
-August 2020 - December 2021 <br>
-- Collected sociolinguistic interviews from native Georgia residents, transcribed participants' speech using PRAAT, and measured vowel space using DARLA.
-- Created Python and R programs to analyze the relationships between participants' political ideology and the "Southern vowels".
-
-**Research Assistant** _DILAC at Georgia Institute of Technology, Atlanta, GA_ <br>
 NLP Analysis on the Works of Ralph Waldo Emerson <br>
 February 2021 - August 2021 <br>
-- Performed entity extraction on collected works of Ralph Waldo Emerson with SpaCy and NeuralCoref libraries.
-- Used SparQL queries on WikiData entities to validate correct entities.
-- Built a knowledge graph of Emerson's frequently mentioned entities for analysis.
+- Performed entity extraction on the collected works of Ralph Waldo Emerson with spaCy and NeuralCoref, validating entities with SPARQL queries against Wikidata.
+- Built a knowledge graph of Emerson's most frequently mentioned entities for analysis, visualized with D3.
+
+**Research Assistant** _Linguistics Department at Georgia Institute of Technology, Atlanta, GA_ <br>
+[Language & Politics in the New South](https://dilac.iac.gatech.edu/node/69) <br>
+August 2020 - December 2021 <br>
+- Collected sociolinguistic interviews from native Georgia residents, transcribed speech in PRAAT, and measured vowel space using DARLA.
+- Ran statistical analyses in R and Python linking Southern vowel features to political ideology and perceptions of it; awarded the President's Undergraduate Research Award.
 
 ## Teaching Experience
 
 **Graduate Teaching Assistant** _College of Computing at Georgia Institute of Technology, Atlanta, GA_ <br>
 CS 4510, Automata and Complexity <br>
 August 2022 - May 2023 <br>
-- Conducted office hours and assisted students in learning about automata.
-- Graded homework and exams and recorded lectures into print outs for students to refer to later.
+- Held office hours, graded homework and exams, and converted recorded lectures into printed notes for students.
 
-**Teaching Assistant** _College of Compuuting at Georgia Institute of Technology, Atlanta, GA_ <br>
+**Teaching Assistant** _College of Computing at Georgia Institute of Technology, Atlanta, GA_ <br>
 CS 1331, Introduction to Object-Oriented Programming <br>
-Januay 2019 - December 2020 <br>
+January 2019 - December 2020 <br>
 - Taught a classroom of 40-50 students for 1.25 hours each week.
 - Served as exam lead and coordinated 33 other TAs in drafting exam questions.
-
