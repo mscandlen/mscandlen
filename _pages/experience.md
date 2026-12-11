@@ -8,15 +8,15 @@ permalink: /experience/
 
 **Senior AI Applied Scientist** _Circle, AI Labs — Remote_<br>
 December 2026 - Present <br>
-- Designed and deployed LLM routing systems that matched tasks to the best-fit model.
-- Built and trained classification models on curated datasets of engineering work.
-- Ran A/B tests and online experiments with live users to compare model performance.
+- Designed and deployed LLM routing systems on the Pi agent harness, matching tasks to the best-fit model across open-source, Claude, GPT, and Gemini models.
+- Built and trained classification models on curated datasets of engineering work using the OpenAI Decisions API and Jev.
+- Ran A/B tests and online experiments with live users, analyzing results in BigQuery to compare model performance.
 - Analyzed user feedback and model behavior to guide model selection.
 
 **AI Applied Scientist II** _Circle, AI Labs — Remote_<br>
 August 2025 - November 2026 <br>
 - Built LLM evaluation benchmarks using E2B sandboxes and the Harbor benchmark suite, testing agents powered by Anthropic, OpenAI, Gemini, and open-source models.
-- Developed public developer tools and CLIs that let AI agents take on-chain actions.
+- Developed public developer tools and CLIs in TypeScript that let AI agents take on-chain actions, using the Open Wallet Standard and wrapping Circle SDKs and kits.
 - Led productionization of a public AI coding agent built with TypeScript and Remix, backed by PostgreSQL, DynamoDB, and AWS S3, with LocalStack for local development.
 - Engineered agent memory, context management, and planning features for long-running sessions in TypeScript.
 - Wrote, tuned, and evaluated prompts using LangSmith tracing and evaluations.
@@ -25,7 +25,7 @@ August 2025 - November 2026 <br>
 **Data Scientist** _HP Inc., AI Systems — Remote_<br>
 January 2024 - July 2025 <br>
 - Built agentic chatbots for data exploration using the Pydantic AI framework, with response caching to reduce latency and cost.
-- Trained and deployed neural network classifiers combining unstructured text and telemetry data.
+- Trained and deployed neural network classifiers in Keras combining unstructured text and telemetry data.
 - Created LLM benchmarking suites with Hugging Face packages to evaluate open-source and fine-tuned models on domain-specific tasks.
 - Engineered Retrieval-Augmented Generation (RAG) systems using open-source LLMs and MongoDB Atlas Vector Search.
 - Built and orchestrated ML pipelines with AWS SageMaker and Airflow DAGs.
@@ -34,7 +34,7 @@ January 2024 - July 2025 <br>
 May - December 2023 <br>
 - Developed temporal machine learning models for change-point and anomaly detection on product data using scikit-learn.
 - Analyzed large-scale telemetry data with PySpark on Spark clusters to derive insights and support decision-making.
-- Led exploration of new data to identify appropriate modeling techniques and extract meaningful patterns.
+- Led exploration of new data in Python, Pandas, and Jupyter notebooks to identify appropriate modeling techniques and extract meaningful patterns.
 - Fine-tuned open-source LLMs using AWS SageMaker JumpStart and explored new LLM use cases.
 
 **Software Development Intern (XR Team)** _State Farm Insurance — Remote_<br>
