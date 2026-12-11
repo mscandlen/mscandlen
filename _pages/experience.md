@@ -15,33 +15,33 @@ December 2026 - Present <br>
 
 **AI Applied Scientist II** _Circle, AI Labs — Remote_<br>
 August 2025 - November 2026 <br>
-- Built LLM evaluation benchmarks across Anthropic, OpenAI, Gemini, and open-source models using E2B sandboxes and Harbor.
+- Built LLM evaluation benchmarks using E2B sandboxes and the Harbor benchmark suite, testing agents powered by Anthropic, OpenAI, Gemini, and open-source models.
 - Developed public developer tools and CLIs that let AI agents take on-chain actions.
-- Led productionization of a public AI coding agent, working across TypeScript, Remix, PostgreSQL, DynamoDB, S3, and LocalStack.
-- Engineered agent memory, context management, and planning features for long-running sessions.
-- Wrote, tuned, and evaluated prompts with LangSmith tracing and evaluation tools.
+- Led productionization of a public AI coding agent built with TypeScript and Remix, backed by PostgreSQL, DynamoDB, and AWS S3, with LocalStack for local development.
+- Engineered agent memory, context management, and planning features for long-running sessions in TypeScript.
+- Wrote, tuned, and evaluated prompts using LangSmith tracing and evaluations.
 - Turned evaluation results into insights for product and marketing teams.
 
 **Data Scientist** _HP Inc., AI Systems — Remote_<br>
 January 2024 - July 2025 <br>
-- Built agentic chatbots for data exploration with Pydantic AI, focusing on latency and cost.
+- Built agentic chatbots for data exploration using the Pydantic AI framework, with response caching to reduce latency and cost.
 - Trained and deployed neural network classifiers combining unstructured text and telemetry data.
-- Created LLM benchmarking suites to evaluate open-source and fine-tuned models on domain-specific tasks.
-- Engineered Retrieval-Augmented Generation (RAG) systems with open-source LLMs and MongoDB Atlas Vector Search.
+- Created LLM benchmarking suites with Hugging Face packages to evaluate open-source and fine-tuned models on domain-specific tasks.
+- Engineered Retrieval-Augmented Generation (RAG) systems using open-source LLMs and MongoDB Atlas Vector Search.
 - Built and orchestrated ML pipelines with AWS SageMaker and Airflow DAGs.
 
 **Data Science Intern** _HP Inc., AI Systems — Houston, TX_<br>
 May - December 2023 <br>
 - Developed temporal machine learning models for change-point and anomaly detection on product data using scikit-learn.
-- Analyzed big data on PySpark clusters to derive insights and support decision-making.
+- Analyzed large-scale telemetry data with PySpark on Spark clusters to derive insights and support decision-making.
 - Led exploration of new data to identify appropriate modeling techniques and extract meaningful patterns.
-- Fine-tuned open-source LLMs with AWS JumpStart and explored new LLM use cases.
+- Fine-tuned open-source LLMs using AWS SageMaker JumpStart and explored new LLM use cases.
 
 **Software Development Intern (XR Team)** _State Farm Insurance — Remote_<br>
 May - August 2020 <br>
 - Applied human-computer interaction guidelines and concepts to create engaging internal applications.
 - Implemented a Virtual Reality simulation for employee onboarding using C# and the Unity IDE.
-- Designed and built a mobile application within the VR simulation with seamless user interactions.
+- Designed and built a mobile application within the VR simulation in Unity with seamless user interactions.
 
 ## Research Experience
 
