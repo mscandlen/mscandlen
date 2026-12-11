@@ -32,8 +32,7 @@ January 2024 - July 2025 <br>
 
 **Data Science Intern** _HP Inc., AI Systems — Houston, TX_<br>
 May - December 2023 <br>
-- Built time-series models to detect anomalies and change-points in product telemetry.
-- Explored new telemetry data sources to decide which modeling approaches fit them.
+- Built time-series models detecting anomalies and change-points in large-scale product telemetry for real-time monitoring.
 - Fine-tuned open-source LLMs to automate internal resources.
 - _Tools: Python, Pandas, Jupyter, scikit-learn, PySpark, AWS SageMaker JumpStart_
 
